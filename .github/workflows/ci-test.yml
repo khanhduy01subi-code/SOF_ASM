@@ -1,0 +1,41 @@
+name: Duy_ASM Automation CI/CD
+
+on:
+  push:
+    branches: [ "main", "master" ]
+  pull_request:
+    branches: [ "main", "master" ]
+  workflow_dispatch:
+    inputs:
+      test_group:
+        description: 'Nhóm test cần chạy (smoke / regression)'
+        required: true
+        default: 'smoke'
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1. Checkout source code Duy_ASM
+        uses: actions/checkout@v4
+
+      - name: 2. Cài đặt JDK 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: 3. Cài đặt Chrome Headless cho Selenium
+        uses: browser-actions/setup-chrome@v1
+
+      - name: 4. Chạy JUnit 5 & TestNG nhóm Smoke
+        run: mvn test -Dgroups=${{ github.event.inputs.test_group || 'smoke' }}
+
+      - name: 5. Upload TestNG Report lên GitHub Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: TestNG-Report-Duy_ASM
+          path: target/surefire-reports/
+          retention-days: 14[cite: 14]

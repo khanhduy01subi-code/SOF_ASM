@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-07T20:53:52 ICT" name="Default suite" finished-at="2026-12-07T20:53:57 ICT" duration-ms="4559">
+    <groups>
+      <group name="smoke">
+        <method signature="DuyAsmAutomationTest.testRegisterAccount()[pri:1, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" name="testRegisterAccount" class="ui.tests.DuyAsmAutomationTest"/>
+        <method signature="DuyAsmAutomationTest.testLoginAdmin()[pri:2, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" name="testLoginAdmin" class="ui.tests.DuyAsmAutomationTest"/>
+        <method signature="DuyAsmAutomationTest.testAdminVideoCRUD()[pri:3, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" name="testAdminVideoCRUD" class="ui.tests.DuyAsmAutomationTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-12-07T20:53:52 ICT" name="Default test" finished-at="2026-12-07T20:53:57 ICT" duration-ms="4559">
+      <class name="ui.tests.DuyAsmAutomationTest">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" started-at="2026-12-07T20:53:52 ICT" name="setUpClass" finished-at="2026-12-07T20:53:55 ICT" duration-ms="2647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="testRegisterAccount()[pri:1, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" started-at="2026-12-07T20:53:55 ICT" name="testRegisterAccount" description="TC_01: Kiểm thử tự động Đăng ký tài khoản" finished-at="2026-12-07T20:53:56 ICT" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegisterAccount -->
+        <test-method signature="testLoginAdmin()[pri:2, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" started-at="2026-12-07T20:53:56 ICT" name="testLoginAdmin" description="TC_03: Kiểm thử tự động Đăng nhập Admin" finished-at="2026-12-07T20:53:56 ICT" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginAdmin -->
+        <test-method signature="testAdminVideoCRUD()[pri:3, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" started-at="2026-12-07T20:53:56 ICT" name="testAdminVideoCRUD" description="TC_05: Kiểm thử tự động CRUD Video trên trang Admin" finished-at="2026-12-07T20:53:57 ICT" duration-ms="820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAdminVideoCRUD -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:ui.tests.DuyAsmAutomationTest@367ffa75]" started-at="2026-12-07T20:53:57 ICT" name="tearDownClass" finished-at="2026-12-07T20:53:57 ICT" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- ui.tests.DuyAsmAutomationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
